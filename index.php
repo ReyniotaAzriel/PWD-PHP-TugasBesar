@@ -33,7 +33,7 @@ session_start();
       <div class="nav-actions">
         <a href="#kontak" class="btn-hubungi">Hubungi Kami</a>
         <?php if (isset($_SESSION['id_pengguna'])): ?>
-          <a href="dashboard.php" class="btn-primary">Dashboard</a>
+          <a href="admin/dashboard.php" class="btn-primary">Dashboard</a>
         <?php else: ?>
           <a href="login.php" class="btn-primary">Login</a>
         <?php endif; ?>
