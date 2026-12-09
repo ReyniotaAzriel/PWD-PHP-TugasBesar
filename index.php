@@ -35,7 +35,7 @@ session_start();
         <?php if (isset($_SESSION['id_pengguna'])): ?>
           <a href="admin/dashboard.php" class="btn-primary">Dashboard</a>
         <?php else: ?>
-          <a href="login.php" class="btn-primary">Login</a>
+          <a href="admin/login.php" class="btn-primary">Login</a>
         <?php endif; ?>
       </div>
     </div>

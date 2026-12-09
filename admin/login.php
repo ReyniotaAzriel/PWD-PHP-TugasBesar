@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (isset($_SESSION['id_pengguna'])) {
-  header('Location: dashboard.php');
+  header('location: dashboard.php');
   exit;
 }
 ?>
@@ -16,13 +16,12 @@ if (isset($_SESSION['id_pengguna'])) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="css/style-login.css">
+  <link rel="stylesheet" href="../css/style-login.css">
 </head>
 
 <body>
 
   <div class="login-container">
-
     <div class="login-card">
 
       <div class="login-header">
@@ -40,14 +39,7 @@ if (isset($_SESSION['id_pengguna'])) {
         </p>
       </div>
 
-      <?php if (isset($_GET['error'])): ?>
-        <div class="alert-error">
-          Email atau password yang Anda masukkan salah!
-        </div>
-      <?php endif; ?>
-
       <form action="proses-login.php" method="post">
-
         <div class="form-group">
           <label for="email">Email</label>
           <div class="input-group">
@@ -79,11 +71,10 @@ if (isset($_SESSION['id_pengguna'])) {
           <i class="fas fa-undo"></i>
           Reset Form
         </button>
-
       </form>
 
       <div class="back-home">
-        <a href="index.php">
+        <a href="../index.php">
           <i class="fas fa-arrow-left"></i>
           Kembali ke Beranda
         </a>
@@ -94,7 +85,6 @@ if (isset($_SESSION['id_pengguna'])) {
     <div class="copyright">
       &copy; <?= date('Y'); ?> Vendra. All Rights Reserved.
     </div>
-
   </div>
 
 </body>
