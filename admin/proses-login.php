@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
   } else {
 ?>
     <script>
-      alert('invalid login');
+      alert('Email atau Password Salah');
     </script>
     <meta http-equiv='refresh' content='0; url=login.php'>
 <?php
